@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hKKI45IpfBzCa_lnhjQ4P",
+    "title": "This is my another post updated",
+    "body": "how good you teach .",
+    "author": "xyz"
+  },
+  {
+    "id": "g5tOpO6O8gl-mHFhApKl8",
+    "title": "xyz updated",
+    "body": "this is body",
+    "author": "Yogesh"
+  },
+  {
+    "id": "7Mc3_oX8R3wX7Z3OFLsLA",
+    "title": "My First Blog Post",
+    "body": "This is a test post created from Postman to check our Spring Boot backend.",
+    "author": "Yogesh"
+  }
+]
